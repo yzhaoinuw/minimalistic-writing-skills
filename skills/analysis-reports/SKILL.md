@@ -1,6 +1,6 @@
 ---
 name: analysis-reports
-description: Conventions for analysis write-ups meant for a collaborator (PI, experimenter, co-author) in a data-analysis repo. Use when writing, revising, restructuring or archiving such a report, or when planning the analysis behind one (statistical unit, controls, exclusions, feature definitions, decisions made without the data owner).
+description: Conventions for analysis write-ups meant for a collaborator (PI, experimenter, co-author) in a data-analysis repo. Use when writing, revising, restructuring or archiving such a report, its definitions supplement, or the reports index.
 ---
 
 # Analysis reports
@@ -58,20 +58,14 @@ Start from [report_template.md](report_template.md). In order:
   could have been detected, rather than "no effect".
 - **Use they/them, or write around it,** for anyone whose pronouns you don't know.
 
-## Analysis habits the reports rely on
+## Definitions, assumptions and counts
 
-- **The statistical unit is the independent one.** Cells, vessels, trials or stacks are nested in animals (and
-  sessions in animals): use mixed models or per-animal summaries, and never count nested items as independent
-  animals. Say in Caveats where the nesting is only approximated (e.g. sessions treated as separate animals).
-- **Judge small effects against controls at matched time points,** not against zero, when they are about as
-  large as control drift.
-- **Prefer observed reference events to derived ones** (a sensor crossing a threshold over a computed midpoint),
-  and say how each is defined.
-- **Never reassign a session or group by its response.** Group membership comes from metadata or records; a
-  weak responder stays in its group, flagged as a question.
-- **Record every decision made without the data owner** (group assignment, exclusion, threshold) as "the
-  user's call, <date>, pending an answer": in the project's `AGENTS.md`, in the report's appendix as an
-  assumption, and as a question until answered. Record the source of each exclusion too (who advised it).
-- **Fix feature definitions once.** When features (onset, peak, recovery...) need choosing, compare candidate
-  definitions once, write the choice and its evidence into a definitions supplement, and have every later
-  analysis call the same code and cite that supplement instead of redoing the comparison.
+- **Define once, cite everywhere.** Each term the reports rest on (a feature such as onset or peak, a reference
+  time, a cut-off) is defined in one place, with the evidence for the choice: a definitions supplement, or the
+  report that owns it. Other reports link there instead of restating it, and never redefine it.
+- **Assumptions go in the appendix.** Every decision made to run the analysis without the data owner's answer
+  (a group assignment, an exclusion, a threshold) is a numbered assumption: what was decided, whose call it was
+  and when. The matching question goes under Questions, and Caveats say which conclusions hinge on it. Say who
+  advised each exclusion.
+- **Give counts at the independent unit.** Pair the number of animals with the nested count ("5 animals, 134
+  capillaries"), and say in Caveats where the statistics only approximate that unit.
