@@ -51,7 +51,7 @@ Start from [report_template.md](report_template.md). In order:
   scale (e.g. "+19% of baseline diameter", "4–6 animals per group").
 - **Current state only.** No revision history, "update" notes or "previously we said" in the body.
 - **Frame questions as the report's, not a person's.** Name a person where a method, definition or data layout
-  is theirs ("Mike's 6 µm cut-off"), not as the owner of a question.
+  is theirs ("the PI's 6 µm cut-off"), not as the owner of a question.
 - **Quote numbers from the generated results files** (the ones the first line cites); never retype or
   recompute them by hand in the report. If a number changes, rerun the code, then update the text.
 - **Say what a null means.** With few animals, "not established" or "untested", plus the size of effect that
