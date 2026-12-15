@@ -40,6 +40,8 @@ minimalistic-writing-skills/
 |  |- analysis-reports/
 |  |  |- SKILL.md            conventions for analysis write-ups for a collaborator
 |  |  |- report_template.md  skeleton of one report
+|  |- readmes/
+|  |  |- SKILL.md            conventions for READMEs and setup/usage guides
 ```
 
 ## What Looks Active vs. Legacy
@@ -50,6 +52,7 @@ Everything in the repo is active; there is no legacy copy.
 
 - [`skills/analysis-reports/SKILL.md`](skills/analysis-reports/SKILL.md)
 - [`skills/analysis-reports/report_template.md`](skills/analysis-reports/report_template.md)
+- [`skills/readmes/SKILL.md`](skills/readmes/SKILL.md)
 
 ## Authored vs. Derived
 
@@ -77,4 +80,5 @@ If you only want to understand the current product, read files in this order:
 ## Questions Worth Clarifying Later
 
 - Whether to package the repo as a Claude Code plugin (one install for all skills, names prefixed with the plugin's) once the skills settle or are shared.
-- Which writing preferences become the next skills (e.g. READMEs, project docs).
+- Which writing preferences become the next skills (e.g. project docs).
+- Whether the rules `readmes` repeats from `analysis-reports` (cut what is implied, current state only) should move to a shared plain-writing skill. Only worth it once a third skill needs them: skills are used through symlinks, so one skill cannot link into another's folder.

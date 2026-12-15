@@ -10,6 +10,16 @@ Update this log at the end of any substantive work session unless the user expli
 
 ## 2026-12-15
 
+### Second skill, readmes, from agent_collab_treaty #19 (claude-opus-5-5)
+
+- Request (user): README-writing guidance proposed for the treaty (agent_collab_treaty issue #19) is writing style and preference, not agent collaboration, so it belongs here. The issue is closed there and points to this skill.
+- Decision: its own skill rather than a part of `analysis-reports`. The reader differs (a user deciding whether to bother, then following steps, vs. a collaborator following an argument), and so does the trigger, so the two descriptions don't overlap.
+- Evidence behind the rules, from the issue: trimming `sleep_scoring`'s README took it from 1824 to 1411 words and its Install section from 117 to 53 lines, with nothing lost that a user acts on. Two of the cut passages had been wrong for months, which is why the skill makes checking claims against the code a rule rather than a tip.
+- Decision: repeat the two rules shared with `analysis-reports/writing.md` instead of linking them, since a skill can't link outside its folder. Pull out a shared skill only if a third one needs them.
+- First sketch, not installed; the user has not yet reviewed the wording.
+- Verification:
+  - `treaty validate .` passed; frontmatter `name: readmes` matches the folder; the skill links to no other file.
+
 ### Guiding principle, method placement, line of reasoning, background doc (claude-opus-5-5)
 
 - Request (user): mine the past analysis repos in `Yue/` for writing preferences; stress the guiding principle; set where methods go; spell out the logic of a report.
