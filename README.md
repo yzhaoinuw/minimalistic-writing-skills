@@ -4,7 +4,7 @@ Claude Code skills for writing: reports, READMEs and other documents, in a lean,
 
 | Skill | Use it for |
 |---|---|
-| [`analysis-reports`](skills/analysis-reports/SKILL.md) | Analysis write-ups for a collaborator: the reports folder, the layout of a report, how to write it. |
+| [`analysis-reports`](skills/analysis-reports/SKILL.md) | An analysis repo that reports to a collaborator: the reports folder, the layout of a report, how to write it, the background doc. |
 
 ## Install
 

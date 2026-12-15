@@ -8,6 +8,20 @@ If today's date already has a `## YYYY-MM-DD` header at the top, add a new `###`
 
 Update this log at the end of any substantive work session unless the user explicitly asks not to document it. **The log records decisions about the project, not the content of the work produced** — the diff already says what changed. See [Work Log Discipline](treaty_conventions.md#work-log-discipline) for what counts as substantive and what to skip.
 
+## 2026-12-15
+
+### Guiding principle, method placement, line of reasoning, background doc (claude-opus-5-5)
+
+- Request (user): mine the past analysis repos in `Yue/` for writing preferences; stress the guiding principle; set where methods go; spell out the logic of a report.
+- Scraped the reports, `AGENTS.md` reminders and work logs of five sibling analysis repos. The user accepted 10 writing points (takeaway before evidence, neutral headings, terms-explained appendix, literal names, claims at the evidence's strength, basis for arbitrary choices, plain statistics, one name per thing, figure discipline, lean follow-up reports). Left out: how to word replies to the PI (the user's call, for now), and rules that are about the analysis (report a scan rather than a best window; call an outlier, don't exclude it).
+- Decision (user): the guiding principle leads the skill: an executive report, plain and direct, for a sharp reader with a short attention span who doesn't read between the lines and doesn't want to be led around.
+- Decision (user): the purpose leads the report and the Summary is the first section. A method gets its own Methodology section when it is a large, key part the questions don't imply; a standard practice the reader may not know (e.g. Holm) gets an appendix entry or footnote; when unsure, ask the user.
+- Decision (user): what matters is the flow of the argument, not connective words: what is given, what we set out to show, how we get there, any blocker and its workaround and why. Logical connectives only where the link isn't plain. The user may refine this through real use.
+- Decision (user): the skill covers preparing a report-oriented repo, not only a report, so the plain-terms background doc (`experiment_background.md` / `background.md` in sibling repos) is in scope. Kept in `analysis-reports` rather than a new skill.
+- Decision: the writing rules move to `writing.md` and the background doc to `background_doc.md`, so `SKILL.md` stays under ~100 lines; the skill keeps its name.
+- Verification:
+  - `treaty validate .` passed.
+
 ## 2026-12-14
 
 ### Set up the repo and the first skill, analysis-reports (claude-opus-5-5)

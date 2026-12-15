@@ -1,6 +1,6 @@
 ---
 name: analysis-reports
-description: Conventions for analysis write-ups meant for a collaborator (PI, experimenter, co-author) in a data-analysis repo. Use when writing, revising, restructuring or archiving such a report, its definitions supplement, or the reports index.
+description: Conventions for a data-analysis repo whose output is write-ups for a collaborator (PI, experimenter, co-author). Use when writing, revising, restructuring or archiving such a report, its definitions supplement or the reports index, or when writing the project's background doc.
 ---
 
 # Analysis reports
@@ -9,11 +9,19 @@ Rules for the write-ups an analysis project hands to the people who own the ques
 (who the collaborator is, cut-offs, group assignments) live in the project's `AGENTS.md`; these rules are the
 generic part. Where they disagree, the project's `AGENTS.md` wins.
 
+## The guiding principle
+
+Write an executive report: plain language, straight to the point, easy to follow. The reader is a sharp
+scientist with a short attention span who doesn't read between the lines and doesn't like to be led around.
+So say every point outright, in the order the argument needs. If the reader has to infer something, they'll miss it.
+Every rule below serves this principle; when a rule and the principle clash, follow the principle.
+
 ## The reports folder
 
 - **Living reports, one per purpose.** Keep a small set under `reports/`, each owning one question (e.g. the
   measurements, the feature definitions, a comparison, the correlations). When new data or answers arrive,
-  **update the report that owns the question** instead of adding a new one.
+  **update the report that owns the question** instead of adding a new one. A report that builds on another
+  covers only what is new and links back for the shared data and methods.
 - **No date in a live report's name.** Its first line says when it was last revised; the history is in git and
   the work log.
 - **Archive, don't delete.** A superseded report moves to `reports/archived/` with a date added to its name
@@ -22,6 +30,7 @@ generic part. Where they disagree, the project's `AGENTS.md` wins.
   one line on `archived/`. Notes for agents and maintainers go in `AGENTS.md`, not there.
 - When restructuring a report, keep heading text the same where you can, so anchor links from other reports and
   docs don't break.
+- **A background doc beside the reports:** see [background_doc.md](background_doc.md).
 
 ## Layout of one report
 
@@ -30,33 +39,36 @@ Start from [report_template.md](report_template.md). In order:
 1. **Title as the question or the subject**, in plain words.
 2. **An italic first line:** `Last revised <date>.`, the code that produced it, the results files its numbers
    come from, and its status if preliminary (what blocks the rest, with a link).
-3. **A short framing paragraph** only if the reader needs it to follow the questions (what can and can't be
-   answered yet, and why).
-4. **A numbered list of the questions the report answers.**
-5. **Summary:** bullets, each tagged with the number of the question it answers, e.g. `**(2) Short claim.**`
-   Definitions the whole report rests on come first. Then the key figure.
-6. **Results:** figures and results together, uninterrupted. Each figure gets a caption saying what a dot, a
-   line and a band are, and whether a drawn fit is the model or only a guide for the eye.
-7. **Methodology** (optional): when the method is part of what the reader must judge, give it its own section
-   after the results. Otherwise put it in the appendix.
-8. **Caveats:** what limits the conclusions (small groups, confounds, assumptions they rest on).
-9. **Questions** for the collaborator or experimenter: numbered, each self-contained, with the session or item
+3. **The purpose, as the leading paragraph:** what the report is for, and what can't be answered yet and why,
+   ending in a numbered list of the questions it answers.
+4. **Summary, the first section:** bullets, each tagged with the number of the question it answers, e.g.
+   `**(2) Short claim.**` Definitions the whole report rests on come first. Then the key figure.
+5. **Results:** figures and results together, uninterrupted.
+6. **Methodology** (when needed): see [where a method goes](#where-a-method-goes).
+7. **Caveats:** what limits the conclusions (small groups, confounds, assumptions they rest on).
+8. **Questions** for the collaborator or experimenter: numbered, each self-contained, with the session or item
    it is about and what answer would change.
-10. **Appendix:** assumptions made to run the analysis, the reasoning behind rules and thresholds (e.g.
-    false-alarm rates), model formulas, what is left out and why, data problems found.
+9. **Appendix:** assumptions made to run the analysis, the reasoning behind rules and thresholds (e.g.
+   false-alarm rates), model formulas, terms explained, what is left out and why, data problems found. Side
+   checks (a sensitivity analysis, a second site) get their own lettered appendix saying what the check is, why
+   it was run and how to read it.
+
+**Headings name the content, not a slant on it** ("Results", "Methodology", not "The six answers" or "Two
+traps"), so the reader sees the structure and can anticipate what comes next.
+
+### Where a method goes
+
+- **Its own Methodology section** when the method is a large, key part of the work that the questions don't
+  already imply (e.g. a mixed model chosen to correlate features with covariates).
+- **A short entry in the appendix** (a "terms explained" entry linked from the term's first use, or a
+  footnote) for a standard practice the reader may not know, such as the Holm correction. Skip what every
+  reader knows (p-values, SEM, a t-test).
+- **When unsure which, ask the user** rather than decide silently.
 
 ## Writing
 
-- **Plain terms for the collaborator.** Define jargon at first use; give numbers with units and a sense of
-  scale (e.g. "+19% of baseline diameter", "4–6 animals per group").
-- **Current state only.** No revision history, "update" notes or "previously we said" in the body.
-- **Frame questions as the report's, not a person's.** Name a person where a method, definition or data layout
-  is theirs ("the PI's 6 µm cut-off"), not as the owner of a question.
-- **Quote numbers from the generated results files** (the ones the first line cites); never retype or
-  recompute them by hand in the report. If a number changes, rerun the code, then update the text.
-- **Say what a null means.** With few animals, "not established" or "untested", plus the size of effect that
-  could have been detected, rather than "no effect".
-- **Use they/them, or write around it,** for anyone whose pronouns you don't know.
+The rules for the text itself, including how to lay out the line of reasoning: [writing.md](writing.md). Read it
+before writing or revising a report.
 
 ## Definitions, assumptions and counts
 
@@ -67,5 +79,7 @@ Start from [report_template.md](report_template.md). In order:
   (a group assignment, an exclusion, a threshold) is a numbered assumption: what was decided, whose call it was
   and when. The matching question goes under Questions, and Caveats say which conclusions hinge on it. Say who
   advised each exclusion.
+- **Explain choices that look arbitrary** (a window length, a 3-point average): their basis, or plainly that
+  it was a convenience pick.
 - **Give counts at the independent unit.** Pair the number of animals with the nested count ("5 animals, 134
   capillaries"), and say in Caveats where the statistics only approximate that unit.

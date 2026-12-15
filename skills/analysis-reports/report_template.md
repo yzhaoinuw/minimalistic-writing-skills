@@ -2,9 +2,7 @@
 
 *Last revised <YYYY-MM-DD>. Code: [`<script>.py`](../<script>.py). Numbers: [`results/<summary>.txt`](../results/<summary>.txt). <Preliminary: what blocks the rest, with a link.>*
 
-<Optional: one short paragraph the reader needs before the questions.>
-
-This report answers:
+<Purpose: what this report is for, and what can't be answered yet and why, in two or three sentences.> It answers:
 
 1. <Question 1>
 2. <Question 2>
@@ -22,11 +20,13 @@ This report answers:
 
 ### <Subsection per question or comparison>
 
-<Figures and numbers, uninterrupted by method.>
+<One line stating what this shows. Then figures and numbers, uninterrupted by method.>
 
 ## Methodology
 
-<Optional: only when the reader must judge the method. Otherwise delete and use the appendix.>
+<Only for a large, key method the questions don't imply: what is given, what we need, how we get there, any
+blocker and its workaround. A standard practice the reader may not know goes under "Terms explained" instead.
+Unsure which? Ask.>
 
 ## Caveats
 
@@ -41,5 +41,9 @@ This report answers:
 ### Assumptions made to run the analysis
 
 1. <Decision, whose call and when, pending what answer.>
+
+### Terms explained
+
+<Standard practices the reader may not know (e.g. Holm correction), linked from their first use.>
 
 ### <Rules, thresholds and their reasoning; model formulas; what is left out and why>
