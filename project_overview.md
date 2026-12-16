@@ -30,6 +30,7 @@ minimalistic-writing-skills/
 |- CLAUDE.md                 points Claude Code to AGENTS.md
 |- project_overview.md
 |- README.md                 reader-facing: the skills, install, use
+|- principles.md             the guiding principle every skill copies
 |- .copier-answers.yml       treaty template answers and version pin
 |- treaty_docs/
 |  |- treaty_conventions.md
@@ -40,6 +41,8 @@ minimalistic-writing-skills/
 |  |- analysis-reports/
 |  |  |- SKILL.md            conventions for analysis write-ups for a collaborator
 |  |  |- report_template.md  skeleton of one report
+|  |  |- writing.md          rules for the text of a report
+|  |  |- background_doc.md   the plain-terms background doc
 |  |- readmes/
 |  |  |- SKILL.md            conventions for READMEs and setup/usage guides
 ```
@@ -58,7 +61,7 @@ Everything in the repo is active; there is no legacy copy.
 
 ### Authored — hand-edit these
 
-- Everything under `skills/`, `README.md`, `AGENTS.md`, `project_overview.md`, `treaty_docs/work_log.md`, `treaty_docs/next_steps.md`.
+- Everything under `skills/` (except the guiding-principle sections, copied from `principles.md`), `principles.md`, `README.md`, `AGENTS.md`, `project_overview.md`, `treaty_docs/work_log.md`, `treaty_docs/next_steps.md`.
 
 ### Derived — never hand-edit; regenerate instead
 
@@ -81,4 +84,4 @@ If you only want to understand the current product, read files in this order:
 
 - Whether to package the repo as a Claude Code plugin (one install for all skills, names prefixed with the plugin's) once the skills settle or are shared.
 - Which writing preferences become the next skills (e.g. project docs).
-- Whether the rules `readmes` repeats from `analysis-reports` (cut what is implied, current state only) should move to a shared plain-writing skill. Only worth it once a third skill needs them: skills are used through symlinks, so one skill cannot link into another's folder.
+- Whether more shared rules belong in `principles.md`, or whether a plugin build could include it instead of copying it into each skill.

@@ -11,9 +11,19 @@ wins.
 
 ## The guiding principle
 
-Write for someone deciding whether to bother, who will stop reading. They want to know what the project does,
+Write for someone reading absent-mindedly, who will drift to something else unless the doc shows a clear path to
+the answers to their questions. Their attention has to be earned, and they won't work out what you leave unsaid. So:
+
+- **Say every point outright,** including what a step implies. If the reader has to infer it, they'll miss it.
+- **The point before the detail:** each section, table or figure opens with what it shows or what to do.
+- **Cut what the reader doesn't need.**
+- **Plain words, one name per thing, current state only** (no "previously", "now supports" or revision notes).
+
+Every rule in a skill serves this principle; when a rule and the principle clash, follow the principle.
+
+Here the reader is deciding whether to bother, and will stop reading. They want to know what the project does,
 whether it fits them, and the shortest path to using it. Tell them what to do; leave out what only shows that the
-work was done. Every rule below serves this principle; when a rule and the principle clash, follow the principle.
+work was done.
 
 ## Structure
 
@@ -31,7 +41,6 @@ work was done. Every rule below serves this principle; when a rule and the princ
 - **Cut what the previous line already implies,** including a preamble that describes the table, video or code
   block right below it.
 - **Tables or lists, not paragraphs,** for choices, options, fields and platforms.
-- **Current state only.** No "new in v2", "now supports" or "previously".
 
 ## Keep it true
 

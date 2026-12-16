@@ -19,7 +19,7 @@ This repo is Markdown only: no code, no environment to activate. The only tools 
 
 Short recipes for the things you'll usually do in a session.
 
-Add a skill: create `skills/<name>/SKILL.md` (frontmatter `name: <name>` and a `description`), plus any files it links to, and add a row to the table in `README.md`.
+Add a skill: create `skills/<name>/SKILL.md` (frontmatter `name: <name>` and a `description`), open it with the shared guiding principle copied from `principles.md`, add any files it links to, and add a row to the table in `README.md`.
 
 Try a skill in Claude Code by linking it into the personal skills folder (only when the user asks; it makes the skill live in every session):
 
@@ -37,6 +37,7 @@ Pre-flight checklist before committing:
 
 - Verification is green (matches the CI check job): `treaty validate .`
 - Each `skills/<name>/SKILL.md` has frontmatter whose `name` matches its folder, and every skill is listed in `README.md`.
+- Each skill's guiding principle still matches `principles.md` word for word.
 - Relative links inside a skill still resolve (skills are used from a symlink, so links must stay within the skill folder).
 - A new `treaty_docs/work_log.md` entry records the decisions made and the verification commands actually run — see [When To Update Treaty Docs](#when-to-update-treaty-docs).
 
@@ -96,4 +97,5 @@ Add domain-specific gotchas here. These are the things that aren't obvious from 
 - **Minimalistic, in content and in form.** Each `SKILL.md` stays short (aim for under ~100 lines); put longer material, such as templates, in files next to it and link them. A rule earns its place by changing what gets written; drop rules that most agents already follow.
 - **The `description` is the trigger.** Claude loads a skill from its frontmatter `description` alone, so it must say plainly when to use the skill. Keep the descriptions of different skills from overlapping.
 - **Generic, and public.** The remote is public. Skills hold no project facts, data, collaborators' names or cluster paths; examples are generic ("the PI's cut-off"). Project specifics stay in each project's own `AGENTS.md`, which points to the skill.
+- **One guiding principle for all skills.** `principles.md` is the source; each `SKILL.md` carries a verbatim copy, then a line on its own reader. Edit `principles.md` first, then every copy. How a document is structured (a report's argument, a guide's steps) stays in each skill, by the user's choice.
 - **Where the rules come from.** `analysis-reports` was drawn from the user's `capillary-CO2-analysis` project (its reports and their conventions); `readmes` from a README trim of `sleep_scoring` (agent_collab_treaty issue #19). When the user states a new writing preference in any project, the skill that covers it is where it lasts.

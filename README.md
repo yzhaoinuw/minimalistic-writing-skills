@@ -2,6 +2,9 @@
 
 Claude Code skills for writing: reports, READMEs and other documents, in a lean, plain style.
 
+All the skills share one guiding principle, in [principles.md](principles.md): write for someone reading
+absent-mindedly: earn their attention with a clear path to their answers, and say every point outright.
+
 | Skill | Use it for |
 |---|---|
 | [`analysis-reports`](skills/analysis-reports/SKILL.md) | An analysis repo that reports to a collaborator: the reports folder, the layout of a report, how to write it, the background doc. |

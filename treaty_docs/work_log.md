@@ -10,6 +10,15 @@ Update this log at the end of any substantive work session unless the user expli
 
 ## 2026-12-15
 
+### One guiding principle shared by all skills (claude-opus-5-5)
+
+- Request (user): the core philosophy (a reader with a short attention span who doesn't read between the lines, so every point is spelled out) should be shared by every writing skill, not live only in `analysis-reports`.
+- Decision: the source is `principles.md` at the repo root, and each `SKILL.md` carries a verbatim copy, followed by a line on its own reader. Rejected: a separate principles skill (Claude loads skills one at a time by description, so it may not load alongside) and a symlink inside each skill folder (breaks if a skill is copied or packaged, and the agent may never open the link). This replaces the earlier plan to pull out a shared skill only once a third skill needs it.
+- Decision (user): the shared principle leaves out how the text is structured. A report follows an argument and a guide follows steps, so each skill handles that in its own context.
+- Rules the principle now covers were removed from the skills: current state only (both), one name per thing and point before the evidence (`writing.md`).
+- Verification:
+  - `treaty validate .` passed; the principle in both `SKILL.md` files matches `principles.md` word for word (checked with a script).
+
 ### Second skill, readmes, from agent_collab_treaty #19 (claude-opus-5-5)
 
 - Request (user): README-writing guidance proposed for the treaty (agent_collab_treaty issue #19) is writing style and preference, not agent collaboration, so it belongs here. The issue is closed there and points to this skill.

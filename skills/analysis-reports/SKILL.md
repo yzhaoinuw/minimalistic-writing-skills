@@ -11,10 +11,18 @@ generic part. Where they disagree, the project's `AGENTS.md` wins.
 
 ## The guiding principle
 
-Write an executive report: plain language, straight to the point, easy to follow. The reader is a sharp
-scientist with a short attention span who doesn't read between the lines and doesn't like to be led around.
-So say every point outright, in the order the argument needs. If the reader has to infer something, they'll miss it.
-Every rule below serves this principle; when a rule and the principle clash, follow the principle.
+Write for someone reading absent-mindedly, who will drift to something else unless the doc shows a clear path to
+the answers to their questions. Their attention has to be earned, and they won't work out what you leave unsaid. So:
+
+- **Say every point outright,** including what a step implies. If the reader has to infer it, they'll miss it.
+- **The point before the detail:** each section, table or figure opens with what it shows or what to do.
+- **Cut what the reader doesn't need.**
+- **Plain words, one name per thing, current state only** (no "previously", "now supports" or revision notes).
+
+Every rule in a skill serves this principle; when a rule and the principle clash, follow the principle.
+
+Here the reader is a sharp scientist who doesn't like to be led around: write an executive report, in the order
+the argument needs.
 
 ## The reports folder
 

@@ -8,6 +8,7 @@ Active threads — read these first to know what work is in flight:
 
 - [User review of the first version](#user-review-of-the-first-version-claude-opus-5-5) — second round committed (2026-12-15); waiting on the user's read.
 - [`readmes` skill, first sketch](#readmes-skill-first-sketch-claude-opus-5-5) — committed 2026-12-15; waiting on the user's read.
+- Shared guiding principle (`principles.md`, copied into each skill) — added 2026-12-15, not committed; waiting on the user's read (claude-opus-5-5).
 
 When an agent (or human) creates or significantly updates a thread/plan here, include model + version, effort/thinking mode, and token budget (if known) in parentheses after the thread name or at the end of the status line, using the same compact convention as `work_log.md`.
 
