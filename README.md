@@ -1,6 +1,8 @@
 # minimalistic-writing-skills
 
-Claude Code skills for writing: reports, READMEs and other documents, in a lean, plain style.
+Agent skills for writing: reports, READMEs and other documents, in a lean, plain style. Each skill is a
+`SKILL.md` folder in the open [Agent Skills](https://agentskills.io) format, which Claude Code, Codex, Gemini CLI,
+GitHub Copilot, Cursor and other agents read.
 
 All the skills share one guiding principle, in [principles.md](principles.md): write for someone reading
 absent-mindedly: earn their attention with a clear path to their answers, and say every point outright.
@@ -12,14 +14,15 @@ absent-mindedly: earn their attention with a clear path to their answers, and sa
 
 ## Install
 
-Claude Code finds skills in `~/.claude/skills/`. Link each skill you want active, so edits here take effect
-everywhere; a skill left unlinked stays invisible:
+Link each skill you want active into your agent's skills folder, so edits here take effect everywhere; a skill
+left unlinked stays invisible. Each agent has its own folder; for Claude Code it is `~/.claude/skills/`:
 
 ```
 ln -s <path to this repo>/skills/<skill> ~/.claude/skills/<skill>
 ```
 
-Once linked, Claude loads a skill when a task fits its description, or you call it with `/<skill>`.
+For another agent, find its skills folder in its docs and link the skill there the same way. Once linked, the agent
+loads a skill when a task fits its description.
 
 ## Use in a project
 

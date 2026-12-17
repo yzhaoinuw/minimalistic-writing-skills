@@ -4,7 +4,7 @@ This document orients a new agent (or human collaborator) to the codebase. It's 
 
 ## What This Repo Is
 
-A collection of Claude Code skills that record one person's preferences for writing: analysis reports, READMEs and other documents, in a lean, plain style. It holds no code. Each skill is a folder of Markdown under `skills/`; Claude Code uses a skill once its folder is linked into `~/.claude/skills/`, and other agents can be pointed at its `SKILL.md` from a project's `AGENTS.md`.
+A collection of agent skills that record one person's preferences for writing: analysis reports, READMEs and other documents, in a lean, plain style. It holds no code. Each skill is a folder of Markdown under `skills/`, in the open Agent Skills (`SKILL.md`) format. An agent uses a skill once its folder is linked into that agent's skills folder (`~/.claude/skills/` for Claude Code); any agent can also be pointed at a `SKILL.md` from a project's `AGENTS.md`.
 
 ## Active Runtime Path
 
@@ -19,7 +19,7 @@ There is no app. The path from "skill exists" to "skill is used":
 
 ### 2. Discovery
 
-- Claude Code lists every skill linked into `~/.claude/skills/` by name and description at session start, loads the full `SKILL.md` when a task fits the description, and also runs it on `/<name>`.
+- An agent that supports skills lists every skill linked into its skills folder by name and description at session start, and loads the full `SKILL.md` when a task fits the description. Claude Code reads `~/.claude/skills/` and also runs a skill on `/<name>`; other agents have their own folders.
 - A project's `AGENTS.md` can point to the `SKILL.md` path, so agents that don't load skills read it directly.
 
 ## Repo Structure Map

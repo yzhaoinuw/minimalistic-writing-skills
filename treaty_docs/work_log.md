@@ -8,6 +8,15 @@ If today's date already has a `## YYYY-MM-DD` header at the top, add a new `###`
 
 Update this log at the end of any substantive work session unless the user explicitly asks not to document it. **The log records decisions about the project, not the content of the work produced** — the diff already says what changed. See [Work Log Discipline](treaty_conventions.md#work-log-discipline) for what counts as substantive and what to skip.
 
+## 2026-12-16
+
+### The repo is for agents in general, not only Claude Code (claude-opus-5-5)
+
+- Request (user): describe the repo as skills for AI agents in general, not Claude skills.
+- Decision: the `SKILL.md` folder format is an open standard (Agent Skills, Dec 2025) read by Codex, Gemini CLI, Copilot, Cursor and others, so the skills need no change; only where each agent looks for skills differs. The README gives Claude Code's folder as the one example and sends readers to their agent's docs for the rest, since sources disagree on some paths (e.g. Codex).
+- Verification:
+  - `treaty validate .` passed.
+
 ## 2026-12-15
 
 ### One guiding principle shared by all skills (claude-opus-5-5)
