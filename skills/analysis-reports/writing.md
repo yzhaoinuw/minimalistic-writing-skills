@@ -20,14 +20,12 @@ instead of reading things in the order they happened to be done.
 
 - **Plain terms for the collaborator.** Define jargon at first use; give numbers with units and a sense of
   scale (e.g. "+19% of baseline diameter", "4–6 animals per group").
-- **Tables use units the reader can read at a glance** (fold change "÷3", "×1.5", not log2).
 - **Name a measure for what it is.** Avoid words that imply a method not used ("predicted by" when nothing was
   fitted).
 - **Claim as much as the evidence supports, and no more.** "Strongest window", not "optimal", when it wins only
   by a hair; "suspected artifact" unless it is known.
 - **Frame questions as the report's, not a person's.** Name a person where a method, definition or data layout
   is theirs ("the PI's 6 µm cut-off"), not as the owner of a question.
-- **Use they/them, or write around it,** for anyone whose pronouns you don't know.
 
 ## Numbers and statistics
 

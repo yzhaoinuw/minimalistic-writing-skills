@@ -8,6 +8,15 @@ If today's date already has a `## YYYY-MM-DD` header at the top, add a new `###`
 
 Update this log at the end of any substantive work session unless the user explicitly asks not to document it. **The log records decisions about the project, not the content of the work produced** — the diff already says what changed. See [Work Log Discipline](treaty_conventions.md#work-log-discipline) for what counts as substantive and what to skip.
 
+## 2026-12-17
+
+### Two rules in `writing.md` (claude-opus-5-5)
+
+- Decision (user): drop the rule on table units (fold change, not log2): too specific and too obvious. It came in with the rules mined from past analysis repos (`9e07b9d`), with no recorded source.
+- Decision (user): drop the pronoun rule; not important enough for the skill.
+- Verification:
+  - `treaty validate .` passed.
+
 ## 2026-12-16
 
 ### The repo is for agents in general, not only Claude Code (claude-opus-5-5)
