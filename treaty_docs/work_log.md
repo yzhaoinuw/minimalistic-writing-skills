@@ -8,6 +8,19 @@ If today's date already has a `## YYYY-MM-DD` header at the top, add a new `###`
 
 Update this log at the end of any substantive work session unless the user explicitly asks not to document it. **The log records decisions about the project, not the content of the work produced** — the diff already says what changed. See [Work Log Discipline](treaty_conventions.md#work-log-discipline) for what counts as substantive and what to skip.
 
+## 2026-12-18
+
+### Issue #1: three gaps in `analysis-reports`, and a data overview report (claude-opus-5-5)
+
+- Request (user): act on issue #1, filed after applying the skill to `ne-pain-analysis` (splitting one dated report into two living ones).
+- Decision: splitting, merging or renaming a report whose content is still current is a restructure (`git mv`), not a supersession; archiving it would leave a third copy of current numbers.
+- Decision (user): findings that answer no report's question (data-quality facts, one-off answers about the data) go in a new standing report, `reports/data_overview.md`, written before the question reports. It checks the data against what the collaborator said, shows the raw data, and lists quirks and bugs. Rejected: the appendix of whichever report found them (hard to find), and a new section in the background doc (that doc holds no numbers). Named "overview", not "exploration", so it reads as describing the data, not hunting for results; it doesn't compare groups, which keeps it apart from the question reports. Model: the first half of `capillary-CO2-analysis/reports/capillary_diam_response.md` (per-mouse time courses, counts).
+- Decision: the background doc's "what we don't know yet" moves to the overview's Questions, so each open fact keeps one copy; the background doc now covers the experiment as designed, the overview the data as recorded.
+- Decision (user): plotting every animal or session is the agent's call; when there are too many, plot one example per type and say how they were picked, or ask the user.
+- Decision: "terms explained" entries are numbered `####` headings linked by a superscript number; footnotes are dropped from the skill, since GitHub renders them at the end of the page, away from their heading.
+- Verification:
+  - `treaty validate .` passed; `SKILL.md` is 99 lines.
+
 ## 2026-12-17
 
 ### Two rules in `writing.md` (claude-opus-5-5)

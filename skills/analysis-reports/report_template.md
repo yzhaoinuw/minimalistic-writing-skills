@@ -44,6 +44,11 @@ Unsure which? Ask.>
 
 ### Terms explained
 
-<Standard practices the reader may not know (e.g. Holm correction), linked from their first use.>
+<Standard practices the reader may not know, one numbered heading each, linked from the term's first use as
+`<sup>[1](#1-holm-correction)</sup>`.>
+
+#### 1. <Term, e.g. Holm correction>
+
+<What it is and why it is used here, in two or three sentences.>
 
 ### <Rules, thresholds and their reasoning; model formulas; what is left out and why>

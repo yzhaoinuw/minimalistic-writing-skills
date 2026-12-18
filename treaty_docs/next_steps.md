@@ -8,6 +8,7 @@ Active threads — read these first to know what work is in flight:
 
 - [User review of the first version](#user-review-of-the-first-version-claude-opus-5-5) — second round committed (2026-12-15); waiting on the user's read.
 - [`readmes` skill, first sketch](#readmes-skill-first-sketch-claude-opus-5-5) — committed 2026-12-15; waiting on the user's read.
+- Issue #1 (`analysis-reports` gaps, plus the data overview report) — applied 2026-12-18; close the issue once committed. Follow-up in `ne-pain-analysis`, only when asked: move the albumin report's "Data checks on the raw recordings" appendix into a `reports/data_overview.md` (claude-opus-5-5).
 - Shared guiding principle (`principles.md`, copied into each skill) — committed in `9e7ce54` (2026-12-15) after the user approved the wording; refine it through real use (claude-opus-5-5).
 
 When an agent (or human) creates or significantly updates a thread/plan here, include model + version, effort/thinking mode, and token budget (if known) in parentheses after the thread name or at the end of the status line, using the same compact convention as `work_log.md`.

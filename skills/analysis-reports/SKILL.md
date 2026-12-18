@@ -1,6 +1,6 @@
 ---
 name: analysis-reports
-description: Conventions for a data-analysis repo whose output is write-ups for a collaborator (PI, experimenter, co-author). Use when writing, revising, restructuring or archiving such a report, its definitions supplement or the reports index, or when writing the project's background doc.
+description: Conventions for a data-analysis repo whose output is write-ups for a collaborator (PI, experimenter, co-author). Use when writing, revising, restructuring or archiving such a report, its data overview, its definitions supplement or the reports index, or when writing the project's background doc.
 ---
 
 # Analysis reports
@@ -30,14 +30,18 @@ the argument needs.
   measurements, the feature definitions, a comparison, the correlations). When new data or answers arrive,
   **update the report that owns the question** instead of adding a new one. A report that builds on another
   covers only what is new and links back for the shared data and methods.
+- **The data overview comes first:** `reports/data_overview.md` checks the data against what the collaborator
+  told us and shows what it looks like, before any report answers their questions. See
+  [data_overview_report.md](data_overview_report.md).
 - **No date in a live report's name.** Its first line says when it was last revised; the history is in git and
   the work log.
 - **Archive, don't delete.** A superseded report moves to `reports/archived/` with a date added to its name
   (frozen snapshots; several versions may sit side by side). Nothing links to it as current.
 - **`reports/README.md` is for readers only:** a one-paragraph intro, a table of the reports and their purpose,
   one line on `archived/`. Notes for agents and maintainers go in `AGENTS.md`, not there.
-- When restructuring a report, keep heading text the same where you can, so anchor links from other reports and
-  docs don't break.
+- **Restructuring is not superseding.** To split, merge or rename a report whose content is still current,
+  `git mv` it, and keep heading text the same where you can, so anchor links from other reports and docs don't
+  break. `archived/` is only for versions that are no longer current.
 - **A background doc beside the reports:** see [background_doc.md](background_doc.md).
 
 ## Layout of one report
@@ -57,7 +61,8 @@ Start from [report_template.md](report_template.md). In order:
 8. **Questions** for the collaborator or experimenter: numbered, each self-contained, with the session or item
    it is about and what answer would change.
 9. **Appendix:** assumptions made to run the analysis, the reasoning behind rules and thresholds (e.g.
-   false-alarm rates), model formulas, terms explained, what is left out and why, data problems found. Side
+   false-alarm rates), model formulas, terms explained, what is left out and why, data problems that change
+   this report's numbers (the details are in the data overview). Side
    checks (a sensitivity analysis, a second site) get their own lettered appendix saying what the check is, why
    it was run and how to read it.
 
@@ -68,9 +73,10 @@ traps"), so the reader sees the structure and can anticipate what comes next.
 
 - **Its own Methodology section** when the method is a large, key part of the work that the questions don't
   already imply (e.g. a mixed model chosen to correlate features with covariates).
-- **A short entry in the appendix** (a "terms explained" entry linked from the term's first use, or a
-  footnote) for a standard practice the reader may not know, such as the Holm correction. Skip what every
-  reader knows (p-values, SEM, a t-test).
+- **A numbered entry under "Terms explained"** in the appendix for a standard practice the reader may not
+  know, such as the Holm correction: a `#### 1. Holm correction` heading, linked from the term's first use as
+  `<sup>[1](#1-holm-correction)</sup>`. Not a Markdown footnote: GitHub moves footnotes to the bottom of the
+  page, away from their heading. Skip what every reader knows (p-values, SEM, a t-test).
 - **When unsure which, ask the user** rather than decide silently.
 
 ## Writing

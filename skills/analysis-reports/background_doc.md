@@ -11,16 +11,16 @@ the project to others.
   and the statistics, at textbook level, not a literature review.
 - **A worked example** when the setup is hard to picture (one session, start to finish).
 - **Words that mean different things here:** overloaded terms and what each means in this project.
-- **What we don't know yet:** open facts about this data set, each one's only copy.
 
 ## How it is written
 
 - **Same writing rules as the reports** ([writing.md](writing.md)): plain terms, the point first, the reasoning
   laid out.
-- **Mark where facts come from.** Facts about this data set say whether they come from the data or from the
-  experimenter; anything unconfirmed is marked so.
-- **No results.** Numbers and findings stay in `reports/`; the background doc links to them, and reports link to
-  it instead of re-explaining the background.
+- **Mark where facts come from.** Facts about the experiment say whether they come from the data or from the
+  experimenter; anything unconfirmed is marked so, and its open question goes in the data overview.
+- **No results, and not the data as recorded.** Numbers and findings stay in `reports/`, and checks of the data
+  against this description go in the data overview ([data_overview_report.md](data_overview_report.md)). The
+  background doc links to them, and reports link to it instead of re-explaining the background.
 - **Separate from `project_overview.md`**, which covers code and data layout. Point to it from `AGENTS.md` and
   `README.md`.
 - **One section per topic.** Add a topic as a new short section in the same style.
